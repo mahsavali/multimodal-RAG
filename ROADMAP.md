@@ -12,8 +12,8 @@
 
 ## Phase 1 — Dataset & Exploration
 
-- [ ] Select primary document dataset
-- [ ] Download dataset
+- [x] Select primary document dataset
+- [x] Download dataset
 - [ ] Understand dataset structure
 - [ ] Create small development subset
 - [ ] Visualize sample documents

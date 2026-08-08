@@ -6,9 +6,9 @@
 - [x] Clone repository
 - [x] Create Python environment
 - [x] Open project in VS Code
-- [ ] Create project structure
-- [ ] Make first local commit
-- [ ] Push project structure to GitHub
+- [x] Create project structure
+- [x] Make first local commit
+- [x] Push project structure to GitHub
 
 ## Phase 1 — Dataset & Exploration
 

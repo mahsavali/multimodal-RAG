@@ -1,0 +1,1996 @@
+{
+  "dataset_name": "MP-DocVQA",
+  "dataset_version": 1.0,
+  "dataset_split": "dev_subset",
+  "num_samples": 100,
+  "data": [
+    {
+      "questionId": 12767,
+      "question": "What is the Actual Analysis for Description?",
+      "doc_id": "fhvg0065",
+      "page_ids": [
+        "fhvg0065_p0",
+        "fhvg0065_p1",
+        "fhvg0065_p2",
+        "fhvg0065_p3",
+        "fhvg0065_p4",
+        "fhvg0065_p5",
+        "fhvg0065_p6"
+      ],
+      "answers": [
+        "Clear, Colorless Liquid",
+        "clear, colorless liquid"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 2945,
+      "question": "What  kind of water is used in the analysis?",
+      "doc_id": "njph0227",
+      "page_ids": [
+        "njph0227_p0",
+        "njph0227_p1",
+        "njph0227_p2",
+        "njph0227_p3",
+        "njph0227_p4",
+        "njph0227_p5",
+        "njph0227_p6",
+        "njph0227_p7"
+      ],
+      "answers": [
+        "Main supply tank",
+        "Main Supply Tank"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 30807,
+      "question": "what is the standard deviation value in summary of biserial correlation in DMB2 column?",
+      "doc_id": "zrxf0227",
+      "page_ids": [
+        "zrxf0227_p0"
+      ],
+      "answers": [
+        ".11"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 27671,
+      "question": "what is the amount of tax?",
+      "doc_id": "rkdv0228",
+      "page_ids": [
+        "rkdv0228_p0",
+        "rkdv0228_p1",
+        "rkdv0228_p2",
+        "rkdv0228_p3",
+        "rkdv0228_p4",
+        "rkdv0228_p5",
+        "rkdv0228_p6",
+        "rkdv0228_p7",
+        "rkdv0228_p8",
+        "rkdv0228_p9",
+        "rkdv0228_p10",
+        "rkdv0228_p11",
+        "rkdv0228_p12",
+        "rkdv0228_p13",
+        "rkdv0228_p14",
+        "rkdv0228_p15",
+        "rkdv0228_p16",
+        "rkdv0228_p17",
+        "rkdv0228_p18",
+        "rkdv0228_p19",
+        "rkdv0228_p20",
+        "rkdv0228_p21",
+        "rkdv0228_p22",
+        "rkdv0228_p23"
+      ],
+      "answers": [
+        "8.52"
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 25321,
+      "question": "What is the topic of Mrs. Karyl Rickard?",
+      "doc_id": "zyhd0227",
+      "page_ids": [
+        "zyhd0227_p0",
+        "zyhd0227_p1",
+        "zyhd0227_p2",
+        "zyhd0227_p3"
+      ],
+      "answers": [
+        "Nutritional Care of the High Risk Infant",
+        "nutritional care of the high risk infant"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 15830,
+      "question": "when is the publication target given in the report ?",
+      "doc_id": "qpvw0217",
+      "page_ids": [
+        "qpvw0217_p5",
+        "qpvw0217_p6",
+        "qpvw0217_p7",
+        "qpvw0217_p8",
+        "qpvw0217_p9",
+        "qpvw0217_p10",
+        "qpvw0217_p11",
+        "qpvw0217_p12",
+        "qpvw0217_p13",
+        "qpvw0217_p14",
+        "qpvw0217_p15",
+        "qpvw0217_p16",
+        "qpvw0217_p17",
+        "qpvw0217_p18",
+        "qpvw0217_p19"
+      ],
+      "answers": [
+        "OCTOBER 2002"
+      ],
+      "answer_page_idx": 11,
+      "data_split": "train"
+    },
+    {
+      "questionId": 11867,
+      "question": "What is the Job no given in the  Send Confirmation report?",
+      "doc_id": "zrff0065",
+      "page_ids": [
+        "zrff0065_p0"
+      ],
+      "answers": [
+        "112"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 63653,
+      "question": "What is the table number?",
+      "doc_id": "fsbf0227",
+      "page_ids": [
+        "fsbf0227_p14",
+        "fsbf0227_p15",
+        "fsbf0227_p16",
+        "fsbf0227_p17",
+        "fsbf0227_p18",
+        "fsbf0227_p19",
+        "fsbf0227_p20",
+        "fsbf0227_p21",
+        "fsbf0227_p22",
+        "fsbf0227_p23"
+      ],
+      "answers": [
+        "TABLE 4'''",
+        "4'''"
+      ],
+      "answer_page_idx": 9,
+      "data_split": "train"
+    },
+    {
+      "questionId": 10074,
+      "question": "What is the date mentioned for Identify Potential Prospects?",
+      "doc_id": "ftmf0024",
+      "page_ids": [
+        "ftmf0024_p0",
+        "ftmf0024_p1",
+        "ftmf0024_p2",
+        "ftmf0024_p3",
+        "ftmf0024_p4",
+        "ftmf0024_p5",
+        "ftmf0024_p6",
+        "ftmf0024_p7",
+        "ftmf0024_p8",
+        "ftmf0024_p9",
+        "ftmf0024_p10"
+      ],
+      "answers": [
+        "July 24 - Nov. 3",
+        "July 24 Nov, 3"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 45600,
+      "question": "What is the MPA-mg for treatment group A?",
+      "doc_id": "fjbw0217",
+      "page_ids": [
+        "fjbw0217_p0",
+        "fjbw0217_p1",
+        "fjbw0217_p2",
+        "fjbw0217_p3",
+        "fjbw0217_p4",
+        "fjbw0217_p5",
+        "fjbw0217_p6",
+        "fjbw0217_p7",
+        "fjbw0217_p8",
+        "fjbw0217_p9",
+        "fjbw0217_p10",
+        "fjbw0217_p11",
+        "fjbw0217_p12",
+        "fjbw0217_p13",
+        "fjbw0217_p14",
+        "fjbw0217_p15",
+        "fjbw0217_p16",
+        "fjbw0217_p17",
+        "fjbw0217_p18",
+        "fjbw0217_p19",
+        "fjbw0217_p20",
+        "fjbw0217_p21",
+        "fjbw0217_p22",
+        "fjbw0217_p23",
+        "fjbw0217_p24",
+        "fjbw0217_p25"
+      ],
+      "answers": [
+        "2.5"
+      ],
+      "answer_page_idx": 12,
+      "data_split": "train"
+    },
+    {
+      "questionId": 3617,
+      "question": "Where is this letter extracted from?",
+      "doc_id": "krxv0228",
+      "page_ids": [
+        "krxv0228_p0",
+        "krxv0228_p1"
+      ],
+      "answers": [
+        "UPBEET MAGAZINE"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 3419,
+      "question": "what is the subtitle under the title of \"the great western sugar company\"?",
+      "doc_id": "grjk0226",
+      "page_ids": [
+        "grjk0226_p0"
+      ],
+      "answers": [
+        "northern Ohio sugar company"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 10817,
+      "question": "Who is the client Services Representative ?",
+      "doc_id": "tsym0052",
+      "page_ids": [
+        "tsym0052_p0",
+        "tsym0052_p1",
+        "tsym0052_p2"
+      ],
+      "answers": [
+        "Deborah Hage"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 24833,
+      "question": "Where is the location of Biology Department?",
+      "doc_id": "fybl0226",
+      "page_ids": [
+        "fybl0226_p0"
+      ],
+      "answers": [
+        "University Of California, San Diego",
+        "UNIVERSITY OF CALIFORNIA, SAN DIEGO"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 26394,
+      "question": "what is the amount of budget in phase 1 in first year ?",
+      "doc_id": "jldg0227",
+      "page_ids": [
+        "jldg0227_p10",
+        "jldg0227_p11",
+        "jldg0227_p12",
+        "jldg0227_p13",
+        "jldg0227_p14",
+        "jldg0227_p15",
+        "jldg0227_p16",
+        "jldg0227_p17",
+        "jldg0227_p18",
+        "jldg0227_p19",
+        "jldg0227_p20"
+      ],
+      "answers": [
+        "10,650",
+        "$ 10,650"
+      ],
+      "answer_page_idx": 6,
+      "data_split": "train"
+    },
+    {
+      "questionId": 54529,
+      "question": "What is the weight of sugar in Milk protein - 75g?",
+      "doc_id": "kpwc0228",
+      "page_ids": [
+        "kpwc0228_p0",
+        "kpwc0228_p1",
+        "kpwc0228_p2"
+      ],
+      "answers": [
+        "9.49"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 3137,
+      "question": "what is the name of corporation?",
+      "doc_id": "grxv0228",
+      "page_ids": [
+        "grxv0228_p0",
+        "grxv0228_p1",
+        "grxv0228_p2",
+        "grxv0228_p3",
+        "grxv0228_p4",
+        "grxv0228_p5",
+        "grxv0228_p6",
+        "grxv0228_p7",
+        "grxv0228_p8",
+        "grxv0228_p9"
+      ],
+      "answers": [
+        "Great Western United Corporation",
+        "great western united corporation"
+      ],
+      "answer_page_idx": 7,
+      "data_split": "train"
+    },
+    {
+      "questionId": 22484,
+      "question": "what is the name of the airport",
+      "doc_id": "xrcy0227",
+      "page_ids": [
+        "xrcy0227_p38",
+        "xrcy0227_p39",
+        "xrcy0227_p40",
+        "xrcy0227_p41",
+        "xrcy0227_p42",
+        "xrcy0227_p43",
+        "xrcy0227_p44"
+      ],
+      "answers": [
+        "la guardia airport",
+        "LA GUARDIA AIRPORT",
+        "la guardia"
+      ],
+      "answer_page_idx": 5,
+      "data_split": "train"
+    },
+    {
+      "questionId": 63462,
+      "question": "Which alphabet represents the second graph?",
+      "doc_id": "xkbw0217",
+      "page_ids": [
+        "xkbw0217_p52",
+        "xkbw0217_p53",
+        "xkbw0217_p54",
+        "xkbw0217_p55"
+      ],
+      "answers": [
+        "B"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 45316,
+      "question": "What is the designation of William M. Carson?",
+      "doc_id": "rqnl0226",
+      "page_ids": [
+        "rqnl0226_p0",
+        "rqnl0226_p1"
+      ],
+      "answers": [
+        "Producing-Processing Representative",
+        "President",
+        "President, Nyssa-Nampa Beet Growers Assoc."
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 25040,
+      "question": "What is the travel expenses?",
+      "doc_id": "gjbl0226",
+      "page_ids": [
+        "gjbl0226_p0",
+        "gjbl0226_p1",
+        "gjbl0226_p2",
+        "gjbl0226_p3",
+        "gjbl0226_p4",
+        "gjbl0226_p5",
+        "gjbl0226_p6",
+        "gjbl0226_p7",
+        "gjbl0226_p8",
+        "gjbl0226_p9",
+        "gjbl0226_p10"
+      ],
+      "answers": [
+        "200.00"
+      ],
+      "answer_page_idx": 6,
+      "data_split": "train"
+    },
+    {
+      "questionId": 48584,
+      "question": "How much milk is desirable a day?",
+      "doc_id": "xhxb0228",
+      "page_ids": [
+        "xhxb0228_p7",
+        "xhxb0228_p8",
+        "xhxb0228_p9",
+        "xhxb0228_p10",
+        "xhxb0228_p11",
+        "xhxb0228_p12",
+        "xhxb0228_p13",
+        "xhxb0228_p14",
+        "xhxb0228_p15",
+        "xhxb0228_p16",
+        "xhxb0228_p17",
+        "xhxb0228_p18",
+        "xhxb0228_p19",
+        "xhxb0228_p20",
+        "xhxb0228_p21"
+      ],
+      "answers": [
+        "3 cups",
+        "At least 3 cups"
+      ],
+      "answer_page_idx": 6,
+      "data_split": "train"
+    },
+    {
+      "questionId": 31177,
+      "question": "who is the professor of Agricultural and Biological Chemistry, Pennsylvania State College?",
+      "doc_id": "yjpg0227",
+      "page_ids": [
+        "yjpg0227_p0",
+        "yjpg0227_p1",
+        "yjpg0227_p2",
+        "yjpg0227_p3",
+        "yjpg0227_p4",
+        "yjpg0227_p5",
+        "yjpg0227_p6",
+        "yjpg0227_p7",
+        "yjpg0227_p8",
+        "yjpg0227_p9"
+      ],
+      "answers": [
+        "Donald E. H. Frear",
+        "donald e. h. frear"
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 1223,
+      "question": "What is TPNA's goal?",
+      "doc_id": "qtjf0226",
+      "page_ids": [
+        "qtjf0226_p0"
+      ],
+      "answers": [
+        "is to supply justification to support maintaining current labeling."
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 18064,
+      "question": "What is the Body weight?",
+      "doc_id": "kpxg0078",
+      "page_ids": [
+        "kpxg0078_p0",
+        "kpxg0078_p1",
+        "kpxg0078_p2",
+        "kpxg0078_p3",
+        "kpxg0078_p4",
+        "kpxg0078_p5",
+        "kpxg0078_p6"
+      ],
+      "answers": [
+        "60 Kg",
+        "60 kg"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 45680,
+      "question": "Who is the Investigator for Gynecol Endocrinol?",
+      "doc_id": "xpww0217",
+      "page_ids": [
+        "xpww0217_p2",
+        "xpww0217_p3",
+        "xpww0217_p4",
+        "xpww0217_p5",
+        "xpww0217_p6",
+        "xpww0217_p7",
+        "xpww0217_p8"
+      ],
+      "answers": [
+        "meuwissen",
+        "Meuwissen"
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 37607,
+      "question": "What is the Av. Sodium in Broccoli, buds (R)?",
+      "doc_id": "kzng0227",
+      "page_ids": [
+        "kzng0227_p2",
+        "kzng0227_p3",
+        "kzng0227_p4",
+        "kzng0227_p5",
+        "kzng0227_p6",
+        "kzng0227_p7",
+        "kzng0227_p8",
+        "kzng0227_p9",
+        "kzng0227_p10",
+        "kzng0227_p11",
+        "kzng0227_p12",
+        "kzng0227_p13",
+        "kzng0227_p14",
+        "kzng0227_p15"
+      ],
+      "answers": [
+        "18"
+      ],
+      "answer_page_idx": 7,
+      "data_split": "train"
+    },
+    {
+      "questionId": 31149,
+      "question": "on what day of the week is the invitation is for?",
+      "doc_id": "ttwg0227",
+      "page_ids": [
+        "ttwg0227_p0"
+      ],
+      "answers": [
+        "wednesday",
+        "Wednesday"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 17642,
+      "question": "What is the Vendor No.?",
+      "doc_id": "jnvh0078",
+      "page_ids": [
+        "jnvh0078_p0",
+        "jnvh0078_p1",
+        "jnvh0078_p2",
+        "jnvh0078_p3",
+        "jnvh0078_p4",
+        "jnvh0078_p5",
+        "jnvh0078_p6",
+        "jnvh0078_p7",
+        "jnvh0078_p8",
+        "jnvh0078_p9",
+        "jnvh0078_p10",
+        "jnvh0078_p11",
+        "jnvh0078_p12",
+        "jnvh0078_p13",
+        "jnvh0078_p14",
+        "jnvh0078_p15",
+        "jnvh0078_p16",
+        "jnvh0078_p17",
+        "jnvh0078_p18",
+        "jnvh0078_p19",
+        "jnvh0078_p20",
+        "jnvh0078_p21",
+        "jnvh0078_p22",
+        "jnvh0078_p23",
+        "jnvh0078_p24",
+        "jnvh0078_p25",
+        "jnvh0078_p26",
+        "jnvh0078_p27"
+      ],
+      "answers": [
+        "92292503"
+      ],
+      "answer_page_idx": 15,
+      "data_split": "train"
+    },
+    {
+      "questionId": 24323,
+      "question": "What is the Total amount of Proposed Budget  for May 1, 1966 through Apr. 30, 1967?",
+      "doc_id": "hjfk0226",
+      "page_ids": [
+        "hjfk0226_p19",
+        "hjfk0226_p20",
+        "hjfk0226_p21",
+        "hjfk0226_p22",
+        "hjfk0226_p23",
+        "hjfk0226_p24",
+        "hjfk0226_p25",
+        "hjfk0226_p26",
+        "hjfk0226_p27"
+      ],
+      "answers": [
+        "$12000",
+        "$12,000"
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 37145,
+      "question": "what is the number at top of the page?",
+      "doc_id": "tnvg0227",
+      "page_ids": [
+        "tnvg0227_p0",
+        "tnvg0227_p1",
+        "tnvg0227_p2"
+      ],
+      "answers": [
+        "2",
+        "-2-"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 11834,
+      "question": "What are the total number of pages SCANNED?",
+      "doc_id": "sjng0065",
+      "page_ids": [
+        "sjng0065_p0",
+        "sjng0065_p1",
+        "sjng0065_p2"
+      ],
+      "answers": [
+        "2 Pages",
+        "2"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 10723,
+      "question": "What is name of RJR Rep?",
+      "doc_id": "hrmw0023",
+      "page_ids": [
+        "hrmw0023_p0",
+        "hrmw0023_p1",
+        "hrmw0023_p2",
+        "hrmw0023_p3",
+        "hrmw0023_p4",
+        "hrmw0023_p5",
+        "hrmw0023_p6",
+        "hrmw0023_p7"
+      ],
+      "answers": [
+        "DICK ALLEN"
+      ],
+      "answer_page_idx": 5,
+      "data_split": "train"
+    },
+    {
+      "questionId": 41018,
+      "question": "what is the name of the university mentioned in the given form ?",
+      "doc_id": "ltbd0227",
+      "page_ids": [
+        "ltbd0227_p0",
+        "ltbd0227_p1"
+      ],
+      "answers": [
+        "Washington University"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 11156,
+      "question": "To whom is the check issued?",
+      "doc_id": "tqgk0023",
+      "page_ids": [
+        "tqgk0023_p0",
+        "tqgk0023_p1",
+        "tqgk0023_p2",
+        "tqgk0023_p3",
+        "tqgk0023_p4",
+        "tqgk0023_p5",
+        "tqgk0023_p6",
+        "tqgk0023_p7",
+        "tqgk0023_p8",
+        "tqgk0023_p9",
+        "tqgk0023_p10",
+        "tqgk0023_p11"
+      ],
+      "answers": [
+        "michael w. philips",
+        "Michael W.Philips"
+      ],
+      "answer_page_idx": 7,
+      "data_split": "train"
+    },
+    {
+      "questionId": 39313,
+      "question": "what is number at bottom left page ?",
+      "doc_id": "tlnf0227",
+      "page_ids": [
+        "tlnf0227_p13",
+        "tlnf0227_p14",
+        "tlnf0227_p15",
+        "tlnf0227_p16",
+        "tlnf0227_p17",
+        "tlnf0227_p18",
+        "tlnf0227_p19",
+        "tlnf0227_p20",
+        "tlnf0227_p21",
+        "tlnf0227_p22",
+        "tlnf0227_p23",
+        "tlnf0227_p24",
+        "tlnf0227_p25",
+        "tlnf0227_p26",
+        "tlnf0227_p27",
+        "tlnf0227_p28",
+        "tlnf0227_p29",
+        "tlnf0227_p30",
+        "tlnf0227_p31",
+        "tlnf0227_p32",
+        "tlnf0227_p33",
+        "tlnf0227_p34",
+        "tlnf0227_p35",
+        "tlnf0227_p36",
+        "tlnf0227_p37"
+      ],
+      "answers": [
+        "8"
+      ],
+      "answer_page_idx": 11,
+      "data_split": "train"
+    },
+    {
+      "questionId": 37909,
+      "question": "what is the name of the method mentioned in the given page ?",
+      "doc_id": "lslw0227",
+      "page_ids": [
+        "lslw0227_p38",
+        "lslw0227_p39",
+        "lslw0227_p40",
+        "lslw0227_p41",
+        "lslw0227_p42",
+        "lslw0227_p43",
+        "lslw0227_p44",
+        "lslw0227_p45",
+        "lslw0227_p46",
+        "lslw0227_p47",
+        "lslw0227_p48",
+        "lslw0227_p49",
+        "lslw0227_p50",
+        "lslw0227_p51",
+        "lslw0227_p52",
+        "lslw0227_p53",
+        "lslw0227_p54",
+        "lslw0227_p55"
+      ],
+      "answers": [
+        "factorial method"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 29635,
+      "question": "Who is the President of the Conference Committee?",
+      "doc_id": "lqnp0227",
+      "page_ids": [
+        "lqnp0227_p0",
+        "lqnp0227_p1",
+        "lqnp0227_p2",
+        "lqnp0227_p3",
+        "lqnp0227_p4"
+      ],
+      "answers": [
+        "J.G.A.J. Hautvast",
+        "j.g.a.j. hautvast"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 4738,
+      "question": "Who is the supplier?",
+      "doc_id": "sljn0226",
+      "page_ids": [
+        "sljn0226_p0",
+        "sljn0226_p1"
+      ],
+      "answers": [
+        "BURKE",
+        "Burke"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 49525,
+      "question": "What percent dose of B12 is excreted by Martha Carlin as per the study?",
+      "doc_id": "rtnb0228",
+      "page_ids": [
+        "rtnb0228_p0"
+      ],
+      "answers": [
+        "74"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 61671,
+      "question": "Who is the chairman of the department of medicine?",
+      "doc_id": "knmc0228",
+      "page_ids": [
+        "knmc0228_p0",
+        "knmc0228_p1",
+        "knmc0228_p2",
+        "knmc0228_p3"
+      ],
+      "answers": [
+        "ROBERT J. BOLT",
+        "Robert J. Bolt"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 14141,
+      "question": "What are the Investments for 31st March 2007?",
+      "doc_id": "mnbx0223",
+      "page_ids": [
+        "mnbx0223_p115",
+        "mnbx0223_p116",
+        "mnbx0223_p117",
+        "mnbx0223_p118",
+        "mnbx0223_p119",
+        "mnbx0223_p120",
+        "mnbx0223_p121",
+        "mnbx0223_p122"
+      ],
+      "answers": [
+        "2505.89"
+      ],
+      "answer_page_idx": 6,
+      "data_split": "train"
+    },
+    {
+      "questionId": 40916,
+      "question": "what is total voucher ?",
+      "doc_id": "nllg0227",
+      "page_ids": [
+        "nllg0227_p5"
+      ],
+      "answers": [
+        "1,246.81"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 9209,
+      "question": "Who is this request from?",
+      "doc_id": "jhjw0023",
+      "page_ids": [
+        "jhjw0023_p0"
+      ],
+      "answers": [
+        "Bonnie Tucker"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 65281,
+      "question": "Which food item has the least percentage of protein?",
+      "doc_id": "snyc0227",
+      "page_ids": [
+        "snyc0227_p29",
+        "snyc0227_p30",
+        "snyc0227_p31",
+        "snyc0227_p32",
+        "snyc0227_p33",
+        "snyc0227_p34",
+        "snyc0227_p35",
+        "snyc0227_p36",
+        "snyc0227_p37",
+        "snyc0227_p38",
+        "snyc0227_p39",
+        "snyc0227_p40",
+        "snyc0227_p41"
+      ],
+      "answers": [
+        "Potato",
+        "POTATO"
+      ],
+      "answer_page_idx": 11,
+      "data_split": "train"
+    },
+    {
+      "questionId": 32768,
+      "question": "what is the title of the page ?",
+      "doc_id": "qnyg0227",
+      "page_ids": [
+        "qnyg0227_p5",
+        "qnyg0227_p6"
+      ],
+      "answers": [
+        "Committee on survey of Food and Nutrition  Research",
+        "committee on survey of food and nutrition research"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 39540,
+      "question": "what is the appendix no.?",
+      "doc_id": "pmlw0227",
+      "page_ids": [
+        "pmlw0227_p0",
+        "pmlw0227_p1",
+        "pmlw0227_p2"
+      ],
+      "answers": [
+        "V"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 21799,
+      "question": "what is the middle name as mentioned in the given application ?",
+      "doc_id": "hnnp0227",
+      "page_ids": [
+        "hnnp0227_p80",
+        "hnnp0227_p81",
+        "hnnp0227_p82",
+        "hnnp0227_p83",
+        "hnnp0227_p84",
+        "hnnp0227_p85",
+        "hnnp0227_p86",
+        "hnnp0227_p87",
+        "hnnp0227_p88"
+      ],
+      "answers": [
+        "steen",
+        "Steen"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 8208,
+      "question": "What is mentioned in the SPEC REVISION Field ?",
+      "doc_id": "ghgw0023",
+      "page_ids": [
+        "ghgw0023_p5",
+        "ghgw0023_p6",
+        "ghgw0023_p7",
+        "ghgw0023_p8",
+        "ghgw0023_p9",
+        "ghgw0023_p10"
+      ],
+      "answers": [
+        "AC"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 5015,
+      "question": "What is the subject of this memo?",
+      "doc_id": "slph0227",
+      "page_ids": [
+        "slph0227_p0",
+        "slph0227_p1"
+      ],
+      "answers": [
+        "Research Committee's Objectives"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 25982,
+      "question": "How many \"Exhibiting\" in Nursing?",
+      "doc_id": "rlyf0227",
+      "page_ids": [
+        "rlyf0227_p0",
+        "rlyf0227_p1",
+        "rlyf0227_p2",
+        "rlyf0227_p3",
+        "rlyf0227_p4",
+        "rlyf0227_p5"
+      ],
+      "answers": [
+        "1,000"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 32320,
+      "question": "what is the name of the bank?",
+      "doc_id": "ykdv0228",
+      "page_ids": [
+        "ykdv0228_p0",
+        "ykdv0228_p1",
+        "ykdv0228_p2",
+        "ykdv0228_p3",
+        "ykdv0228_p4",
+        "ykdv0228_p5",
+        "ykdv0228_p6",
+        "ykdv0228_p7",
+        "ykdv0228_p8",
+        "ykdv0228_p9",
+        "ykdv0228_p10",
+        "ykdv0228_p11",
+        "ykdv0228_p12",
+        "ykdv0228_p13"
+      ],
+      "answers": [
+        "FIRST AMERICAN NATIONAL BANK",
+        "First American National Bank"
+      ],
+      "answer_page_idx": 11,
+      "data_split": "train"
+    },
+    {
+      "questionId": 9316,
+      "question": "What is the Avg. Industry CPW mentioned?",
+      "doc_id": "kznm0020",
+      "page_ids": [
+        "kznm0020_p0",
+        "kznm0020_p1",
+        "kznm0020_p2"
+      ],
+      "answers": [
+        "156"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 26403,
+      "question": "what is the amount of budget given in phase 4 in first year ?",
+      "doc_id": "jldg0227",
+      "page_ids": [
+        "jldg0227_p10",
+        "jldg0227_p11",
+        "jldg0227_p12",
+        "jldg0227_p13",
+        "jldg0227_p14",
+        "jldg0227_p15",
+        "jldg0227_p16",
+        "jldg0227_p17",
+        "jldg0227_p18",
+        "jldg0227_p19",
+        "jldg0227_p20"
+      ],
+      "answers": [
+        "81,000"
+      ],
+      "answer_page_idx": 6,
+      "data_split": "train"
+    },
+    {
+      "questionId": 11691,
+      "question": "What is the transmission mode?",
+      "doc_id": "tzgn0052",
+      "page_ids": [
+        "tzgn0052_p0"
+      ],
+      "answers": [
+        "EMMR"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 41032,
+      "question": "What is the total voucher?",
+      "doc_id": "ffmg0227",
+      "page_ids": [
+        "ffmg0227_p0",
+        "ffmg0227_p1"
+      ],
+      "answers": [
+        "3,677.52"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 31161,
+      "question": "who is dean of School of Pharmacy, Medical College of Virginia?",
+      "doc_id": "yjpg0227",
+      "page_ids": [
+        "yjpg0227_p0",
+        "yjpg0227_p1",
+        "yjpg0227_p2",
+        "yjpg0227_p3",
+        "yjpg0227_p4",
+        "yjpg0227_p5",
+        "yjpg0227_p6",
+        "yjpg0227_p7",
+        "yjpg0227_p8",
+        "yjpg0227_p9"
+      ],
+      "answers": [
+        "R. B. Smith, Jr.",
+        "r. b. smith, jr."
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 48908,
+      "question": "What is the Project expenditure for UNMC SCN-1?",
+      "doc_id": "grvv0228",
+      "page_ids": [
+        "grvv0228_p25"
+      ],
+      "answers": [
+        "210"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 39805,
+      "question": "Who is it sent to?",
+      "doc_id": "ghpc0227",
+      "page_ids": [
+        "ghpc0227_p0",
+        "ghpc0227_p1",
+        "ghpc0227_p2",
+        "ghpc0227_p3"
+      ],
+      "answers": [
+        "Lusaka Aidto: 320"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 18320,
+      "question": "what is the value of cost as mentioned in the given proposal ?",
+      "doc_id": "grdl0079",
+      "page_ids": [
+        "grdl0079_p0"
+      ],
+      "answers": [
+        "$4,050",
+        "$ 4,050"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 40257,
+      "question": "what is the date mentioned in the given page ?",
+      "doc_id": "frvf0227",
+      "page_ids": [
+        "frvf0227_p0",
+        "frvf0227_p1",
+        "frvf0227_p2",
+        "frvf0227_p3",
+        "frvf0227_p4",
+        "frvf0227_p5",
+        "frvf0227_p6"
+      ],
+      "answers": [
+        "may 1977"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 38915,
+      "question": "Which year is written on the seal in round shape?",
+      "doc_id": "kknd0217",
+      "page_ids": [
+        "kknd0217_p0",
+        "kknd0217_p1",
+        "kknd0217_p2",
+        "kknd0217_p3",
+        "kknd0217_p4"
+      ],
+      "answers": [
+        "1776"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 23704,
+      "question": "What is the Department?",
+      "doc_id": "hnnp0227",
+      "page_ids": [
+        "hnnp0227_p51",
+        "hnnp0227_p52",
+        "hnnp0227_p53",
+        "hnnp0227_p54",
+        "hnnp0227_p55",
+        "hnnp0227_p56",
+        "hnnp0227_p57",
+        "hnnp0227_p58",
+        "hnnp0227_p59",
+        "hnnp0227_p60",
+        "hnnp0227_p61",
+        "hnnp0227_p62",
+        "hnnp0227_p63",
+        "hnnp0227_p64",
+        "hnnp0227_p65",
+        "hnnp0227_p66",
+        "hnnp0227_p67",
+        "hnnp0227_p68",
+        "hnnp0227_p69",
+        "hnnp0227_p70",
+        "hnnp0227_p71",
+        "hnnp0227_p72",
+        "hnnp0227_p73",
+        "hnnp0227_p74"
+      ],
+      "answers": [
+        "Epidemiology"
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 29919,
+      "question": "What is the Location on the letter?",
+      "doc_id": "jsjg0227",
+      "page_ids": [
+        "jsjg0227_p0",
+        "jsjg0227_p1"
+      ],
+      "answers": [
+        "NEW HAVEN, CONNECTICUT",
+        "New Haven, Connecticut"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 8397,
+      "question": "What is Response Code Number ?",
+      "doc_id": "jmlw0023",
+      "page_ids": [
+        "jmlw0023_p0",
+        "jmlw0023_p1",
+        "jmlw0023_p2"
+      ],
+      "answers": [
+        "Z40"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 19485,
+      "question": "what is the amount of total expenditures mentioned in the given report ?",
+      "doc_id": "frhx0227",
+      "page_ids": [
+        "frhx0227_p0"
+      ],
+      "answers": [
+        "$ 9,648.33",
+        "$9,648.33"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 61017,
+      "question": "In which year \"the Short-Doyle Act\" was amended?",
+      "doc_id": "phvd0227",
+      "page_ids": [
+        "phvd0227_p40",
+        "phvd0227_p41",
+        "phvd0227_p42",
+        "phvd0227_p43"
+      ],
+      "answers": [
+        "1963"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 27661,
+      "question": "what does WU stand for ?",
+      "doc_id": "yzlp0227",
+      "page_ids": [
+        "yzlp0227_p0",
+        "yzlp0227_p1"
+      ],
+      "answers": [
+        "Western Union"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 18395,
+      "question": "Which division is mentioned?",
+      "doc_id": "fpgg0078",
+      "page_ids": [
+        "fpgg0078_p0"
+      ],
+      "answers": [
+        "TOXICOLOGY",
+        "Toxicology"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 49784,
+      "question": "When is the Invocation?",
+      "doc_id": "xfhb0228",
+      "page_ids": [
+        "xfhb0228_p7",
+        "xfhb0228_p8",
+        "xfhb0228_p9",
+        "xfhb0228_p10",
+        "xfhb0228_p11",
+        "xfhb0228_p12",
+        "xfhb0228_p13",
+        "xfhb0228_p14",
+        "xfhb0228_p15",
+        "xfhb0228_p16",
+        "xfhb0228_p17",
+        "xfhb0228_p18",
+        "xfhb0228_p19",
+        "xfhb0228_p20",
+        "xfhb0228_p21",
+        "xfhb0228_p22",
+        "xfhb0228_p23"
+      ],
+      "answers": [
+        "10:00 a.m."
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    },
+    {
+      "questionId": 40985,
+      "question": "what is the emp. no. of  Bernice Mckell ?",
+      "doc_id": "hjmg0227",
+      "page_ids": [
+        "hjmg0227_p0",
+        "hjmg0227_p1"
+      ],
+      "answers": [
+        "581748"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 30267,
+      "question": "What is the Date voucher prepared?",
+      "doc_id": "lxlg0227",
+      "page_ids": [
+        "lxlg0227_p0"
+      ],
+      "answers": [
+        "September 22, 1964"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 24963,
+      "question": "what is the amount of total direct costs mentioned in the given budget ?",
+      "doc_id": "fznk0226",
+      "page_ids": [
+        "fznk0226_p0",
+        "fznk0226_p1",
+        "fznk0226_p2",
+        "fznk0226_p3",
+        "fznk0226_p4"
+      ],
+      "answers": [
+        "3000",
+        "$ 3000"
+      ],
+      "answer_page_idx": 4,
+      "data_split": "train"
+    },
+    {
+      "questionId": 35877,
+      "question": "All three are built to what design?",
+      "doc_id": "lmyl0226",
+      "page_ids": [
+        "lmyl0226_p0",
+        "lmyl0226_p1"
+      ],
+      "answers": [
+        "rugged Conkey design",
+        "the rugged Conkey design"
+      ],
+      "answer_page_idx": 1,
+      "data_split": "train"
+    },
+    {
+      "questionId": 6678,
+      "question": "When is the check to be dated?",
+      "doc_id": "yfkp0000",
+      "page_ids": [
+        "yfkp0000_p5"
+      ],
+      "answers": [
+        "01/15/95"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 26086,
+      "question": "What is the Cost of Equipment for Requested Research Corp.?",
+      "doc_id": "qzhg0227",
+      "page_ids": [
+        "qzhg0227_p0",
+        "qzhg0227_p1",
+        "qzhg0227_p2",
+        "qzhg0227_p3",
+        "qzhg0227_p4",
+        "qzhg0227_p5",
+        "qzhg0227_p6",
+        "qzhg0227_p7",
+        "qzhg0227_p8",
+        "qzhg0227_p9",
+        "qzhg0227_p10",
+        "qzhg0227_p11"
+      ],
+      "answers": [
+        "$3,675"
+      ],
+      "answer_page_idx": 6,
+      "data_split": "train"
+    },
+    {
+      "questionId": 3640,
+      "question": "what is the request they have received in the letter ?",
+      "doc_id": "stvx0227",
+      "page_ids": [
+        "stvx0227_p0",
+        "stvx0227_p1"
+      ],
+      "answers": [
+        "request for our fresh fruit coupon offer.",
+        "for our fresh fruit coupon offer"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 35036,
+      "question": "what is the street address of Fitzsimons General Hospital  ?",
+      "doc_id": "qskg0227",
+      "page_ids": [
+        "qskg0227_p0",
+        "qskg0227_p1",
+        "qskg0227_p2",
+        "qskg0227_p3",
+        "qskg0227_p4",
+        "qskg0227_p5",
+        "qskg0227_p6"
+      ],
+      "answers": [
+        "denver 30",
+        "Denver 30"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 43186,
+      "question": "What is the amount of 1st quarter check mentioned in the form?",
+      "doc_id": "qjgn0226",
+      "page_ids": [
+        "qjgn0226_p74",
+        "qjgn0226_p75",
+        "qjgn0226_p76",
+        "qjgn0226_p77",
+        "qjgn0226_p78",
+        "qjgn0226_p79",
+        "qjgn0226_p80",
+        "qjgn0226_p81",
+        "qjgn0226_p82",
+        "qjgn0226_p83",
+        "qjgn0226_p84"
+      ],
+      "answers": [
+        "$7,389.94"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 29988,
+      "question": "what is the total number of beds in Short- Term?",
+      "doc_id": "jryc0227",
+      "page_ids": [
+        "jryc0227_p17",
+        "jryc0227_p18",
+        "jryc0227_p19",
+        "jryc0227_p20",
+        "jryc0227_p21",
+        "jryc0227_p22",
+        "jryc0227_p23",
+        "jryc0227_p24",
+        "jryc0227_p25",
+        "jryc0227_p26",
+        "jryc0227_p27",
+        "jryc0227_p28",
+        "jryc0227_p29",
+        "jryc0227_p30",
+        "jryc0227_p31",
+        "jryc0227_p32",
+        "jryc0227_p33",
+        "jryc0227_p34",
+        "jryc0227_p35",
+        "jryc0227_p36",
+        "jryc0227_p37"
+      ],
+      "answers": [
+        "749"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 7892,
+      "question": "What is the Date?",
+      "doc_id": "ggdn0020",
+      "page_ids": [
+        "ggdn0020_p0",
+        "ggdn0020_p1",
+        "ggdn0020_p2",
+        "ggdn0020_p3",
+        "ggdn0020_p4",
+        "ggdn0020_p5",
+        "ggdn0020_p6",
+        "ggdn0020_p7"
+      ],
+      "answers": [
+        "7/31/98",
+        "7-31-98"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 23893,
+      "question": "Where are all meals served?",
+      "doc_id": "jhgk0226",
+      "page_ids": [
+        "jhgk0226_p0",
+        "jhgk0226_p1",
+        "jhgk0226_p2",
+        "jhgk0226_p3",
+        "jhgk0226_p4",
+        "jhgk0226_p5"
+      ],
+      "answers": [
+        "south windsor room",
+        "South Windsor Room"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 34969,
+      "question": "what is the contract no.?",
+      "doc_id": "rkmg0227",
+      "page_ids": [
+        "rkmg0227_p0",
+        "rkmg0227_p1"
+      ],
+      "answers": [
+        "DA-49-007-MD-1024"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 24070,
+      "question": "what is the name of the department mentioned in the given letter?",
+      "doc_id": "ffgk0226",
+      "page_ids": [
+        "ffgk0226_p0"
+      ],
+      "answers": [
+        "department of chemistry",
+        "DEPARTMENT OF CHEMISTRY"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 53863,
+      "question": "what is the phone no. mentioned ?",
+      "doc_id": "xybg0023",
+      "page_ids": [
+        "xybg0023_p0",
+        "xybg0023_p1",
+        "xybg0023_p2"
+      ],
+      "answers": [
+        "732-225-4774"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 42510,
+      "question": "What is the total number of Patients?",
+      "doc_id": "ggxn0226",
+      "page_ids": [
+        "ggxn0226_p45",
+        "ggxn0226_p46",
+        "ggxn0226_p47",
+        "ggxn0226_p48",
+        "ggxn0226_p49",
+        "ggxn0226_p50",
+        "ggxn0226_p51",
+        "ggxn0226_p52",
+        "ggxn0226_p53",
+        "ggxn0226_p54",
+        "ggxn0226_p55",
+        "ggxn0226_p56",
+        "ggxn0226_p57",
+        "ggxn0226_p58",
+        "ggxn0226_p59",
+        "ggxn0226_p60",
+        "ggxn0226_p61",
+        "ggxn0226_p62",
+        "ggxn0226_p63",
+        "ggxn0226_p64",
+        "ggxn0226_p65",
+        "ggxn0226_p66",
+        "ggxn0226_p67",
+        "ggxn0226_p68",
+        "ggxn0226_p69",
+        "ggxn0226_p70",
+        "ggxn0226_p71",
+        "ggxn0226_p72",
+        "ggxn0226_p73",
+        "ggxn0226_p74",
+        "ggxn0226_p75",
+        "ggxn0226_p76",
+        "ggxn0226_p77"
+      ],
+      "answers": [
+        "60"
+      ],
+      "answer_page_idx": 20,
+      "data_split": "train"
+    },
+    {
+      "questionId": 49482,
+      "question": "How much is the hotel cost?",
+      "doc_id": "nlnb0228",
+      "page_ids": [
+        "nlnb0228_p0",
+        "nlnb0228_p1",
+        "nlnb0228_p2",
+        "nlnb0228_p3"
+      ],
+      "answers": [
+        "$ 10.00",
+        "$10.00"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 16137,
+      "question": "Who was the main competitor of Cavalier?",
+      "doc_id": "hsyn0081",
+      "page_ids": [
+        "hsyn0081_p22",
+        "hsyn0081_p23",
+        "hsyn0081_p24",
+        "hsyn0081_p25",
+        "hsyn0081_p26",
+        "hsyn0081_p27",
+        "hsyn0081_p28",
+        "hsyn0081_p29"
+      ],
+      "answers": [
+        "Ford Escort"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 29674,
+      "question": "When is the invoice dated?",
+      "doc_id": "nzkp0227",
+      "page_ids": [
+        "nzkp0227_p0",
+        "nzkp0227_p1",
+        "nzkp0227_p2",
+        "nzkp0227_p3",
+        "nzkp0227_p4",
+        "nzkp0227_p5"
+      ],
+      "answers": [
+        "April 19, 1977"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 15836,
+      "question": "what is the due date (draft) mentioned in the given letter ?",
+      "doc_id": "ymvw0217",
+      "page_ids": [
+        "ymvw0217_p1"
+      ],
+      "answers": [
+        "July 23, 2001",
+        "july 23, 2001"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 27844,
+      "question": "What is the 1978-79 season?",
+      "doc_id": "rxnp0227",
+      "page_ids": [
+        "rxnp0227_p0",
+        "rxnp0227_p1"
+      ],
+      "answers": [
+        "f",
+        "F"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 62200,
+      "question": "What is the import project time for wharf examinations?",
+      "doc_id": "qzwd0228",
+      "page_ids": [
+        "qzwd0228_p57",
+        "qzwd0228_p58",
+        "qzwd0228_p59",
+        "qzwd0228_p60",
+        "qzwd0228_p61",
+        "qzwd0228_p62",
+        "qzwd0228_p63",
+        "qzwd0228_p64",
+        "qzwd0228_p65",
+        "qzwd0228_p66",
+        "qzwd0228_p67",
+        "qzwd0228_p68",
+        "qzwd0228_p69",
+        "qzwd0228_p70",
+        "qzwd0228_p71",
+        "qzwd0228_p72",
+        "qzwd0228_p73",
+        "qzwd0228_p74",
+        "qzwd0228_p75",
+        "qzwd0228_p76",
+        "qzwd0228_p77",
+        "qzwd0228_p78",
+        "qzwd0228_p79",
+        "qzwd0228_p80",
+        "qzwd0228_p81",
+        "qzwd0228_p82",
+        "qzwd0228_p83",
+        "qzwd0228_p84",
+        "qzwd0228_p85",
+        "qzwd0228_p86",
+        "qzwd0228_p87",
+        "qzwd0228_p88",
+        "qzwd0228_p89",
+        "qzwd0228_p90",
+        "qzwd0228_p91",
+        "qzwd0228_p92",
+        "qzwd0228_p93",
+        "qzwd0228_p94",
+        "qzwd0228_p95"
+      ],
+      "answers": [
+        "(0.6)",
+        "0.6"
+      ],
+      "answer_page_idx": 20,
+      "data_split": "train"
+    },
+    {
+      "questionId": 29453,
+      "question": "What was the title of the symposium?",
+      "doc_id": "rtbm0227",
+      "page_ids": [
+        "rtbm0227_p0",
+        "rtbm0227_p1",
+        "rtbm0227_p2"
+      ],
+      "answers": [
+        "\"Evaluating Human Nutrition Intervention Programs\""
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 46429,
+      "question": "What is the proposed end date to obtain the abstract that Storment submitted to SGI?",
+      "doc_id": "zrvw0217",
+      "page_ids": [
+        "zrvw0217_p0",
+        "zrvw0217_p1",
+        "zrvw0217_p2",
+        "zrvw0217_p3",
+        "zrvw0217_p4",
+        "zrvw0217_p5",
+        "zrvw0217_p6",
+        "zrvw0217_p7",
+        "zrvw0217_p8",
+        "zrvw0217_p9",
+        "zrvw0217_p10",
+        "zrvw0217_p11"
+      ],
+      "answers": [
+        "3/13/02"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 42904,
+      "question": "What is the Page Number?",
+      "doc_id": "rmwn0226",
+      "page_ids": [
+        "rmwn0226_p0",
+        "rmwn0226_p1",
+        "rmwn0226_p2",
+        "rmwn0226_p3",
+        "rmwn0226_p4",
+        "rmwn0226_p5",
+        "rmwn0226_p6",
+        "rmwn0226_p7",
+        "rmwn0226_p8",
+        "rmwn0226_p9",
+        "rmwn0226_p10",
+        "rmwn0226_p11",
+        "rmwn0226_p12",
+        "rmwn0226_p13",
+        "rmwn0226_p14",
+        "rmwn0226_p15",
+        "rmwn0226_p16",
+        "rmwn0226_p17",
+        "rmwn0226_p18",
+        "rmwn0226_p19"
+      ],
+      "answers": [
+        "1"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 39568,
+      "question": "what is the amount of patient days in the year 1975 ?",
+      "doc_id": "yljd0227",
+      "page_ids": [
+        "yljd0227_p24",
+        "yljd0227_p25",
+        "yljd0227_p26",
+        "yljd0227_p27",
+        "yljd0227_p28"
+      ],
+      "answers": [
+        "25569"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 24931,
+      "question": "who's sign was there at the end of the letter ?",
+      "doc_id": "kfbl0226",
+      "page_ids": [
+        "kfbl0226_p0"
+      ],
+      "answers": [
+        "Marlene M. Machut"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 15718,
+      "question": "What is the UB for Select for Dec 93?",
+      "doc_id": "rxyn0081",
+      "page_ids": [
+        "rxyn0081_p0",
+        "rxyn0081_p1",
+        "rxyn0081_p2",
+        "rxyn0081_p3",
+        "rxyn0081_p4",
+        "rxyn0081_p5",
+        "rxyn0081_p6",
+        "rxyn0081_p7",
+        "rxyn0081_p8",
+        "rxyn0081_p9",
+        "rxyn0081_p10",
+        "rxyn0081_p11",
+        "rxyn0081_p12",
+        "rxyn0081_p13",
+        "rxyn0081_p14",
+        "rxyn0081_p15",
+        "rxyn0081_p16",
+        "rxyn0081_p17",
+        "rxyn0081_p18"
+      ],
+      "answers": [
+        "0.70"
+      ],
+      "answer_page_idx": 2,
+      "data_split": "train"
+    },
+    {
+      "questionId": 55038,
+      "question": "What was the starting time?",
+      "doc_id": "fqdg0072",
+      "page_ids": [
+        "fqdg0072_p10",
+        "fqdg0072_p11"
+      ],
+      "answers": [
+        "10:05"
+      ],
+      "answer_page_idx": 0,
+      "data_split": "train"
+    },
+    {
+      "questionId": 53288,
+      "question": "Who is it From?",
+      "doc_id": "kzmm0020",
+      "page_ids": [
+        "kzmm0020_p0",
+        "kzmm0020_p1",
+        "kzmm0020_p2",
+        "kzmm0020_p3"
+      ],
+      "answers": [
+        "David Cook"
+      ],
+      "answer_page_idx": 3,
+      "data_split": "train"
+    }
+  ]
+}
